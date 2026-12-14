@@ -1560,4 +1560,4 @@ st.markdown("---")
 st.caption(
     "Catatan: Dashboard ini menggunakan data ISPU yang tersedia pada dataset. Interpretasi penyebab polusi perlu dilengkapi dengan data meteorologi, lalu lintas, aktivitas industri, dan sumber emisi lainnya."
 )
-st.markdown('<div class="footer-box">© 2026 Raihan Ferdyanza w/ AI</div>', unsafe_allow_html=True)
+st.markdown('<div class="footer-box">© 2026</div>', unsafe_allow_html=True)
